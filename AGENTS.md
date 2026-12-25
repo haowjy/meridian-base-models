@@ -2,9 +2,9 @@
 
 The model aliases every Meridian package shares, in `mars.toml`. meridian-base depends on it.
 
-## Writing an alias
+## Adding or changing a model
 
-Define an alias with the bare canonical model ID and no `provider`, and let Mars resolve the runnable provider through
+Each model is a `[models.<alias>]` entry in `mars.toml`. Define an alias with the bare canonical model ID and no `provider`, and let Mars resolve the runnable provider through
 harness discovery. Set `provider` only when two providers serve the same model ID and Mars picks the wrong one.
 
 ```toml
