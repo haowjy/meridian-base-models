@@ -1,6 +1,6 @@
 [package]
 name = "meridian-base-models"
-version = "0.1.0"
+version = "0.1.1"
 description = "The model names Meridian's agents use: which model each one means, and what it is good at."
 requires-mars = ">=0.20.0"
 schema = 1
