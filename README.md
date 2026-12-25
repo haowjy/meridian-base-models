@@ -16,8 +16,10 @@ descriptions.
 | Alias | Description |
 |---|---|
 | `astra` | Persistent and fast toward a result it can check, with a strong visual and spatial sense. |
+| `carbon` | Complex coding, math and science over long runs, and long-form fiction; costs more than neon. |
 | `deepseek` | Cheap; good at bounded repo changes and bulk drafting. |
 | `fable` | The deepest judgment on whether a design is right at all. Slowest, and heavy on tokens. |
+| `flash-lite` | Fast, very cheap worker for small, focused subagent tasks in bulk. |
 | `glm` | Open-weight; strong at fiction and roleplay over long sessions and at backend, repo-scale coding, middling at frontend UI and design taste. |
 | `glm-flash` | Cheapest open-weight worker: bounded searches, summaries and tool loops. |
 | `grok` | Long-horizon coding and knowledge work. |
