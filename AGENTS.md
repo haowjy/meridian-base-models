@@ -22,5 +22,5 @@ fails when it is stale.
 
 ## Releasing
 
-Dependents take any 1.x, so a release reaches them without one of their own. That makes a removed or renamed alias a
-major version: agents in other packages may still name it. A new alias, a new pattern or new words are a patch.
+Dependents take any 0.1.x, so a patch reaches them without a release of their own. That makes a removed or renamed
+alias a minor version: agents in other packages may still name it. A new alias, a new pattern or new words are a patch.
