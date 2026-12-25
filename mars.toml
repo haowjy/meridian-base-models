@@ -60,25 +60,31 @@ exclude = ["*:*"]
 description = "Open-weight; strong at fiction and roleplay over long sessions and at backend, repo-scale coding, middling at frontend UI and design taste."
 default_effort = "high"
 model = "glm-5.3"
+match = ["glm-*"]
+exclude = ["*flash*"]
 
 [models.kimi]
 harness = "opencode"
 description = "Long coding and research over large inputs; good at frontend."
 default_effort = "high"
 model = "kimi-k3"
+match = ["kimi-*"]
 
 [models.muse]
 harness = "opencode"
 description = "Coding and computer use on simpler and UI tasks."
 model = "muse-spark-1.3"
+match = ["muse-spark-*"]
 
 [models.hy4-flash]
 description = "Fast and cheap at short-context prose: cold reads and drafting."
 model = "hy4-flash"
+match = ["hy4*-flash*"]
 
 [models.glm-flash]
 description = "Cheapest open-weight worker: bounded searches, summaries and tool loops."
 model = "glm-5.3-flash"
+match = ["glm-*flash*"]
 
 [models.grok]
 harness = "opencode"
@@ -119,23 +125,49 @@ exclude = [
     "*orchestrator*",
 ]
 
+[models.carbon]
+description = "Complex coding, math and science over long runs, and long-form fiction; costs more than neon."
+match = ["*gemini*carbon*"]
+exclude = [
+    "*image*",
+    "*tts*",
+    "*live*",
+    "*contributor*",
+    "*orchestrator*",
+]
+
+[models.flash-lite]
+description = "Fast, very cheap worker for small, focused subagent tasks in bulk."
+match = ["*gemini*flash-lite*"]
+exclude = [
+    "*image*",
+    "*tts*",
+    "*live*",
+]
+
+# OpenAI releases a `-healthcare` variant after the model it is built on, so without the exclude in the four
+# tables below, the newest match would be that variant.
 [models.sol]
 harness = "codex"
 description = "Brute strength on long, hard technical work and math."
-match = ["gpt-*-sol"]
+match = ["gpt-*sol*"]
+exclude = ["*healthcare*"]
 
 [models.terra]
 harness = "codex"
 description = "Fast computer use and clear technical writing."
-match = ["gpt-*-terra"]
+match = ["gpt-*terra*"]
+exclude = ["*healthcare*"]
 
 [models.luna]
 harness = "codex"
 description = "Cheap general worker for bounded implementation, exploration and summaries."
-match = ["gpt-*-luna"]
+match = ["gpt-*luna*"]
+exclude = ["*healthcare*"]
 
 [models.astra]
 harness = "codex"
 description = "Persistent and fast toward a result it can check, with a strong visual and spatial sense."
 default_effort = "high"
-match = ["gpt-*-astra"]
+match = ["gpt-*astra*"]
+exclude = ["*healthcare*"]
