@@ -4,6 +4,8 @@ Be brief. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Vers
 
 ## [Unreleased]
 
+## [0.1.2] - 2026-12-27
+
 - `astra`: drop inaccurate "and fast", and clarify description as 3D and spatial sense rather than visual sense so agents don't route UI/visual taste to it.
 - `neon`: drop inaccurate "Fast", highlight strongest layout/structural organization (information density, willing to delete), and note weaker blank-slate visual styling.
 
