@@ -15,7 +15,7 @@ descriptions.
 <!-- models-table:start -->
 | Alias | Description |
 |---|---|
-| `astra` | Persistent and fast toward a result it can check, with a strong visual and spatial sense. |
+| `astra` | Persistent toward a result it can check, with strong 3D and spatial sense. |
 | `carbon` | Complex coding, math and science over long runs, and long-form fiction; costs more than neon. |
 | `deepseek` | Cheap; good at bounded repo changes and bulk drafting. |
 | `fable` | The deepest judgment on whether a design is right at all. Slowest, and heavy on tokens. |
@@ -29,7 +29,7 @@ descriptions.
 | `kimi` | Long coding and research over large inputs; good at frontend. |
 | `luna` | Cheap general worker for bounded implementation, exploration and summaries. |
 | `muse` | Coding and computer use on simpler and UI tasks. |
-| `neon` | Fast and literal, with structural judgment on par with opus. |
+| `neon` | Literal; strongest at layout and structural organization (information density, willing to delete), weaker at blank-slate visual styling. |
 | `opus` | Careful, with strong taste, design judgment, and visual/spatial reading; fits new work into what is already there. |
 | `sol` | Brute strength on long, hard technical work and math. |
 | `sonnet` | Daily implementation, frontend polish, documents and bounded review. |

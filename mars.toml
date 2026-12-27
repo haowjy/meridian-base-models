@@ -112,9 +112,9 @@ exclude = [
     "*orchestrator*",
 ]
 
-# Effort for profiles: not low; xhigh is slow and verbose.
+# Effort for profiles: `high` overthinks heavily (100k+ output tokens); profiles override to `medium` for coding, reviews, and live UI prototyping. Avoid `low` and `xhigh` (slow and verbose).
 [models.neon]
-description = "Fast and literal, with structural judgment on par with opus."
+description = "Literal; strongest at layout and structural organization (information density, willing to delete), weaker at blank-slate visual styling."
 default_effort = "high"
 match = ["*gemini*neon*"]
 exclude = [
@@ -167,7 +167,7 @@ exclude = ["*healthcare*"]
 
 [models.astra]
 harness = "codex"
-description = "Persistent and fast toward a result it can check, with a strong visual and spatial sense."
+description = "Persistent toward a result it can check, with strong 3D and spatial sense."
 default_effort = "high"
 match = ["gpt-*astra*"]
 exclude = ["*healthcare*"]
