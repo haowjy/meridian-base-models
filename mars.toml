@@ -59,7 +59,6 @@ exclude = ["*:*"]
 [models.glm]
 description = "Open-weight; strong at fiction and roleplay over long sessions and at backend, repo-scale coding, middling at frontend UI and design taste."
 default_effort = "high"
-model = "glm-5.3"
 match = ["glm-*"]
 exclude = ["*flash*", "*-legal*"]
 
