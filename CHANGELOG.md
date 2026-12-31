@@ -4,6 +4,10 @@ Be brief. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Vers
 
 ## [Unreleased]
 
+### Changed
+
+- `glm` follows the newest GLM, now `glm-5.4`, instead of staying on `glm-5.3`. ([#5](https://github.com/haowjy/meridian-base-models/pull/5))
+
 ## [0.1.3] - 2026-12-31
 
 ### Changed
