@@ -4,6 +4,8 @@ Be brief. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Vers
 
 ## [Unreleased]
 
+## [0.1.3] - 2026-12-31
+
 ### Changed
 
 - `glm`, `glm-flash`, `kimi` and `grok` no longer cover specialist versions (legal, coding and multi-agent). Each still picks the same model, but disabling one no longer turns those off. ([#4](https://github.com/haowjy/meridian-base-models/pull/4))
