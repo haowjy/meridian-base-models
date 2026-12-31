@@ -61,7 +61,7 @@ description = "Open-weight; strong at fiction and roleplay over long sessions an
 default_effort = "high"
 model = "glm-5.3"
 match = ["glm-*"]
-exclude = ["*flash*"]
+exclude = ["*flash*", "*-legal*"]
 
 [models.kimi]
 harness = "opencode"
@@ -69,6 +69,7 @@ description = "Long coding and research over large inputs; good at frontend."
 default_effort = "high"
 model = "kimi-k3"
 match = ["kimi-*"]
+exclude = ["*-code*"]
 
 [models.muse]
 harness = "opencode"
@@ -85,6 +86,7 @@ match = ["hy4*-flash*"]
 description = "Cheapest open-weight worker: bounded searches, summaries and tool loops."
 model = "glm-5.3-flash"
 match = ["glm-*flash*"]
+exclude = ["*-legal*"]
 
 [models.grok]
 harness = "opencode"
@@ -97,6 +99,7 @@ exclude = [
     "*-image*",
     "*-video*",
     "grok-build-*",
+    "*multi-agent*",
 ]
 
 # Effort for profiles: medium for scoped edits and tool turns, high default for agentic coding; xhigh multiplies tool calls and reasoning tokens for small gains.
